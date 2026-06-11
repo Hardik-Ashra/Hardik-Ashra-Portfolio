@@ -86,8 +86,8 @@ export const projects = [
     description:
       "AI-powered tool that converts hand-drawn sketches into production-ready UI code. Explores how AI can accelerate the design-to-development workflow by transforming rough UI sketches into structured HTML/CSS layouts.",
     tech: ["Next.js", "Redux", "Convex", "Polar", "ShadCN UI"],
-    github: "https://github.com/Hardik-Ashra/sketch-loop",
-    live: "https://sketch-loop.vercel.app",
+    github: "https://github.com/Hardik-Ashra/sketch-loop-Master",
+    live: "https://sketch-loop-v2.vercel.app/",
     accent: "#FF6B35",
   },
   {
